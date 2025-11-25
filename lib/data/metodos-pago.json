@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "codigo": "CC",
+    "descripcion": "Tarjeta de Crédito"
+  },
+  {
+    "id": 2,
+    "codigo": "PAYPAL",
+    "descripcion": "PayPal"
+  },
+  {
+    "id": 3,
+    "codigo": "TRANSFER",
+    "descripcion": "Transferencia Bancaria"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "codigo": "PENDING",
+    "descripcion": "Pendiente"
+  },
+  {
+    "id": 2,
+    "codigo": "COMPLETED",
+    "descripcion": "Completado"
+  },
+  {
+    "id": 3,
+    "codigo": "CANCELLED",
+    "descripcion": "Cancelado"
+  }
+]

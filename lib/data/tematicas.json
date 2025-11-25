@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "codigo": "COMP",
+    "descripcion": "Computación e Informática",
+    "hLecturaId": 1
+  },
+  {
+    "id": 2,
+    "codigo": "FICT",
+    "descripcion": "Ficción Clásica",
+    "hLecturaId": 2
+  },
+  {
+    "id": 3,
+    "codigo": "SCIFI",
+    "descripcion": "Ciencia Ficción y Distopía",
+    "hLecturaId": 3
+  }
+]
